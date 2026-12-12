@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+agentcli/__init__.py
+agentcli/__main__.py
+agentcli_compiler.egg-info/PKG-INFO
+agentcli_compiler.egg-info/SOURCES.txt
+agentcli_compiler.egg-info/dependency_links.txt
+agentcli_compiler.egg-info/entry_points.txt
+agentcli_compiler.egg-info/top_level.txt
+tests/test_core.py
